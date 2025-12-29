@@ -1,3 +1,1 @@
-Ukraine - murders!
-
-Welcome to the gridlex wiki!
+Let's cleanse the internet of political squabbles!
